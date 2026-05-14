@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Car Sale Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+    <script src="main.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+     <!-- Navbar -->
+<header>
+    <!-- Nav Container -->
+    <div class="nav container">
+        <!-- Menu Icon -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!-- Logo -->
+        <a href="#" class="logo">Nyewa <span>mobilaja</span></a>
+
+        <!-- Nav List -->
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sportcar.html">Sport Car</a></li>
+    <li><a href="dieselcar.html">Diesel Car</a></li>
+    <li><a href="hybridcar.html" class="active">Hybrid Car</a></li>
+</ul>
+<!-- Search Icon -->
+<i class='bx bx-search' id="search-icon"></i>
+<!-- Search Box -->
+<div class="search-box container">
+    <input type="search" name="" id="" placeholder="Search here...">
+</div>
+</header>
+
+<div class="main-content">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <h1 class="hero-title">🏎️ Mobil Sport Premium</h1>
+            <p class="hero-subtitle">Rasakan sensasi berkendara dengan performa terbaik</p>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <h3 class="filter-title">Filter Berdasarkan Kategori</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" href="sportcar.html">Semua</button>
+                <button class="filter-btn" href="luxury.html">Luxury</button>
+                <button class="filter-btn" onclick="filterCars('supercar')">Supercar</button>
+                <button class="filter-btn" onclick="filterCars('convertible')">Convertible</button>
+                <button class="filter-btn" onclick="filterCars('racing')">Racing</button>
+            </div>
+        </div>
+
+        <!-- Sports Car Menu -->
+        <div class="sports-menu" id="carGrid">
+            <!-- Lamborghini Aventador -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/CSH.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Chery Super Hybrid </h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>700 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.9s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V12</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 4.000.000/hari</div>
+                    <p class="car-description">Chery Super Hybrid (CSH) adalah sistem powertrain hybrid generasi kelima yang menggabungkan keunggulan<br>
+                    kendaraan listrik (EV) dan hybrid (HEV), dirancang agar efisien, responsif, dan canggih secara teknologi.<br>
+                    Sistem ini sudah resmi diperkenalkan di Indonesia oleh PT Chery Sales Indonesia (CSI) pada Maret 2025</p>
+                    <button class="rent-btn" onclick="rentCar('Lamborghini Aventador')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Ferrari 488 GTB -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/jaeeco.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Jaecoo J7 SHS</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>661 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.0s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 6.500.000/hari</div>
+                    <p class="car-description">Memiliki aura SUV premium dengan gaya modern—gril besar beraksen metalik, lampu utama LED ramping, dan DRL horizontal yang futuristik</p>
+                    <button class="rent-btn" onclick="rentCar('Ferrari 488 GTB')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Porsche 911 Turbo S -->
+            <div class="car-card" data-category="luxury">
+                <div class="car-image">
+                    <div class="car-badge">LUXURY</div>
+                    <img src="img/lexus.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Lexus LM 350h Hybrid</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>640 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.7s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>H6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 5.000.000/hari</div>
+                    <p class="car-description">Lexus LM generasi kedua (AW10) mengusung segmen baru "Luxury Mover"—MPV ultra-mewah dengan<br> 
+                    orientasi penumpang belakang—yang memadukan kenyamanan ala first-class dengan teknologi hybrid modern.</p>
+                    <button class="rent-btn" onclick="rentCar('Porsche 911 Turbo S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- McLaren 720S -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/yaris.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Toyota Yaris Cross Hybrid</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>710 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.8s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 2.200.000/hari</div>
+                    <p class="car-description">Toyota Yaris Cross Hybrid merupakan versi crossover dari Yaris hatchback berbasis platform TNGA-GA-B (XP210), tersedia sejak 2020 di Jepang dan Eropa 
+. Pada Mei 2023, versi lokal berbasis DNGA (AC200) mulai diproduksi di Indonesia sebagai hybrid kedua yang diproduksi dalam negeri</p>
+                    <button class="rent-btn" onclick="rentCar('McLaren 720S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- BMW M4 Convertible -->
+            <div class="car-card" data-category="convertible">
+                <div class="car-image">
+                    <div class="car-badge">CONVERTIBLE</div>
+                    <img src="img/cooper.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Mini Cooper</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>473 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 4.1s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>I6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 1.800.000/hari</div>
+                    <p class="car-description">awalnya lahir di Inggris pada tahun 1959 sebagai mobil kecil yang irit dan lincah.
+Versi “Cooper” sendiri dikembangkan oleh John Cooper, seorang insinyur balap, sehingga Mini menjadi mobil kecil dengan performa sporty.</p>
+                    <button class="rent-btn" onclick="rentCar('BMW M4 Convertible')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Audi R8 V10 -->
+            <div class="car-card" data-category="racing">
+                <div class="car-image">
+                    <div class="car-badge">LUXURY</div>
+                    <img src="img/ES.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Lexus ES 300h</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>562 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.5s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V10</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 10.000.000/hari</div>
+                    <p class="car-description">Lexus ES 300h adalah sedan mewah hibrida yang menggabungkan kenyamanan, kemewahan, dan efisiensi bahan bakar, dilengkapi dengan mesin bensin 2,5 liter dan motor listrik</p>
+                    <button class="rent-btn" onclick="rentCar('Audi R8 V10')">Sewa Sekarang</button>
+                </div>
+            </div>
+        </div>
+
+
+        
+        <!-- Special Offers -->
+        <div class="special-section">
+            <div style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-radius: 20px; padding: 30px; margin-top: 50px; text-align: center; box-shadow: var(--shadow);">
+                <h2 style="color: var(--main-color); margin-bottom: 15px;">🔥 Promo Spesial Sport Car</h2>
+                <p style="margin-bottom: 20px; color: #666;">Sewa mobil sport selama 3 hari atau lebih dan dapatkan diskon 20%!</p>
+                <button class="rent-btn" style="max-width: 200px; margin: 0 auto;" onclick="showPromo()">Lihat Promo</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

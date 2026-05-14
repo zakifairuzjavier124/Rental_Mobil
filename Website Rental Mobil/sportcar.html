@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Car Sale Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+    <script src="main.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+     <!-- Navbar -->
+<header>
+    <!-- Nav Container -->
+    <div class="nav container">
+        <!-- Menu Icon -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!-- Logo -->
+        <a href="#" class="logo">Nyewa <span>mobilaja</span></a>
+
+        <!-- Nav List -->
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sportcar.html" class="active">Sport Car</a></li>
+    <li><a href="dieselcar.html">Diesel Car</a></li>
+    <li><a href="hybridcar.html">Hybrid Car</a></li>
+</ul>
+<!-- Search Icon -->
+<i class='bx bx-search' id="search-icon"></i>
+<!-- Search Box -->
+<div class="search-box container">
+    <input type="search" name="" id="" placeholder="Search here...">
+</div>
+</header>
+
+<div class="main-content">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <h1 class="hero-title">🏎️ Mobil Sport Premium</h1>
+            <p class="hero-subtitle">Rasakan sensasi berkendara dengan performa terbaik</p>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <h3 class="filter-title">Filter Berdasarkan Kategori</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" href="sportcar.html">Semua</button>
+                <button class="filter-btn" href="luxury.html">Luxury</button>
+                <button class="filter-btn" onclick="filterCars('supercar')">Supercar</button>
+                <button class="filter-btn" onclick="filterCars('convertible')">Convertible</button>
+                <button class="filter-btn" onclick="filterCars('racing')">Racing</button>
+            </div>
+        </div>
+
+        <!-- Sports Car Menu -->
+        <div class="sports-menu" id="carGrid">
+            <!-- Lamborghini Aventador -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/mobil sport.png" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Lamborghini Aventador</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>700 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.9s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V12</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 5.000.000/hari</div>
+                    <p class="car-description">Supercar legendaris dengan desain agresif dan performa luar biasa. Nikmati pengalaman berkendara yang tak terlupakan.</p>
+                    <button class="rent-btn" onclick="rentCar('Lamborghini Aventador')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Ferrari 488 GTB -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/ferarri 2.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Ferrari 488 GTB</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>661 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.0s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 4.500.000/hari</div>
+                    <p class="car-description">Masterpiece Ferrari dengan teknologi Formula 1. Kombinasi sempurna antara kecepatan dan kemewahan.</p>
+                    <button class="rent-btn" onclick="rentCar('Ferrari 488 GTB')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Porsche 911 Turbo S -->
+            <div class="car-card" data-category="luxury">
+                <div class="car-image">
+                    <div class="car-badge">LUXURY</div>
+                    <img src="img/porsche 2.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Porsche 911 Turbo S</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>640 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.7s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>H6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 3.800.000/hari</div>
+                    <p class="car-description">Ikon mobil sport Jerman dengan handling sempurna. Cocok untuk perjalanan jarak jauh dengan kenyamanan maksimal.</p>
+                    <button class="rent-btn" onclick="rentCar('Porsche 911 Turbo S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- McLaren 720S -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/McLaren 720S.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">McLaren 720S</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>710 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.8s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 4.200.000/hari</div>
+                    <p class="car-description">Teknologi aerodinamika canggih dengan pintu butterfly yang ikonik. Pengalaman berkendara futuristik yang menakjubkan.</p>
+                    <button class="rent-btn" onclick="rentCar('McLaren 720S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- BMW M4 Convertible -->
+            <div class="car-card" data-category="convertible">
+                <div class="car-image">
+                    <div class="car-badge">CONVERTIBLE</div>
+                    <img src="img/BMW M$.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">BMW M4 Convertible</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>473 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 4.1s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>I6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 2.800.000/hari</div>
+                    <p class="car-description">Nikmati angin segar dengan atap terbuka. Perfect untuk weekend getaway dengan gaya dan performa BMW M.</p>
+                    <button class="rent-btn" onclick="rentCar('BMW M4 Convertible')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Audi R8 V10 -->
+            <div class="car-card" data-category="racing">
+                <div class="car-image">
+                    <img src="img/audi.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Audi R8 V10</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>562 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.5s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V10</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 3.500.000/hari</div>
+                    <p class="car-description">Suara mesin V10 yang memukau dengan teknologi Quattro. Pengalaman driving yang pure dan menantang.</p>
+                    <button class="rent-btn" onclick="rentCar('Audi R8 V10')">Sewa Sekarang</button>
+                </div>
+            </div>
+        </div>
+
+
+        
+        <!-- Special Offers -->
+        <div class="special-section">
+            <div style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-radius: 20px; padding: 30px; margin-top: 50px; text-align: center; box-shadow: var(--shadow);">
+                <h2 style="color: var(--main-color); margin-bottom: 15px;">🔥 Promo Spesial Sport Car</h2>
+                <p style="margin-bottom: 20px; color: #666;">Sewa mobil sport selama 3 hari atau lebih dan dapatkan diskon 20%!</p>
+                <button class="rent-btn" style="max-width: 200px; margin: 0 auto;" onclick="showPromo()">Lihat Promo</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

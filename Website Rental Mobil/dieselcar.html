@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Car Sale Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+    <script src="main.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+     <!-- Navbar -->
+<header>
+    <!-- Nav Container -->
+    <div class="nav container">
+        <!-- Menu Icon -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <!-- Logo -->
+        <a href="#" class="logo">Nyewa <span>mobilaja</span></a>
+
+        <!-- Nav List -->
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sportcar.html">Sport Car</a></li>
+    <li><a href="dieselcar.html" class="active">Diesel Car</a></li>
+    <li><a href="hybridcar.html">Hybrid Car</a></li>
+</ul>
+<!-- Search Icon -->
+<i class='bx bx-search' id="search-icon"></i>
+<!-- Search Box -->
+<div class="search-box container">
+    <input type="search" name="" id="" placeholder="Search here...">
+</div>
+</header>
+
+<div class="main-content">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <h1 class="hero-title">🏎️ Mobil Sport Premium</h1>
+            <p class="hero-subtitle">Rasakan sensasi berkendara dengan performa terbaik</p>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <h3 class="filter-title">Filter Berdasarkan Kategori</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" href="sportcar.html">Semua</button>
+                <button class="filter-btn" href="luxury.html">Luxury</button>
+                <button class="filter-btn" onclick="filterCars('supercar')">Supercar</button>
+                <button class="filter-btn" onclick="filterCars('convertible')">Convertible</button>
+                <button class="filter-btn" onclick="filterCars('racing')">Racing</button>
+            </div>
+        </div>
+
+        <!-- Sports Car Menu -->
+        <div class="sports-menu" id="carGrid">
+            <!-- Lamborghini Aventador -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/fortuner.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Toyota Fortuner</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>700 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.9s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V12</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 5.000.000/hari</div>
+                    <p class="car-description">Toyota Fortuner adalah SUV (Sport Utility Vehicle) kelas menengah yang diproduksi<br> 
+                    oleh Toyota sejak tahun 2004. Mobil ini dikenal sebagai kendaraan tangguh<br>
+                    dengan desain gagah, kapasitas penumpang besar, serta performa mesin yang andal untuk berbagai medan.</p>
+                    <button class="rent-btn" onclick="rentCar('Lamborghini Aventador')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Ferrari 488 GTB -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/Pajero.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Pajero Sport</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>661 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.0s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 10.500.000/hari</div>
+                    <p class="car-description">Mitsubishi Pajero Sport adalah SUV (Sport Utility Vehicle) kelas menengah yang diproduksi Mitsubishi Motors,<br> 
+                    pertama kali diluncurkan pada tahun 1996. Di Indonesia, mobil ini menjadi pesaing utama Toyota Fortuner<br>
+                    karena sama-sama berkapasitas 7 penumpang, berdesain gagah, dan memiliki performa mesin yang tangguh.</p>
+                    <button class="rent-btn" onclick="rentCar('Ferrari 488 GTB')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Porsche 911 Turbo S -->
+            <div class="car-card" data-category="luxury">
+                <div class="car-image">
+                    <div class="car-badge">LUXURY</div>
+                    <img src="img/hyundai palisade.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Hyundai Palisade</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>640 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.7s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>H6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 3.800.000/hari</div>
+                    <p class="car-description">Hyundai Palisade adalah SUV premium berukuran besar (full-size SUV)<br>
+                    yang pertama kali diperkenalkan tahun 2018. Mobil ini menjadi flagship SUV Hyundai dan ditujukan untuk segmen menengah ke atas,<br> 
+                    bersaing dengan Toyota Fortuner, Mitsubishi Pajero Sport, maupun SUV premium lain.</p>
+                    <button class="rent-btn" onclick="rentCar('Porsche 911 Turbo S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- McLaren 720S -->
+            <div class="car-card" data-category="supercar">
+                <div class="car-image">
+                    <div class="car-badge">SUPERCAR</div>
+                    <img src="img/Land Cruiser.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Toyota Land Cruiser</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>710 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 2.8s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V8 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 6.200.000/hari</div>
+                    <p class="car-description">Toyota Land Cruiser adalah SUV legendaris dari Toyota yang dikenal sebagai<br> 
+                    salah satu kendaraan paling tangguh dan ikonis di dunia. Pertama kali hadir pada tahun 1951, Land Cruiser telah berevolusi dari kendaraan<br> 
+                    utilitas sederhana menjadi SUV mewah berperforma tinggi tanpa meninggalkan DNA ketahanannya.</p>
+                    <button class="rent-btn" onclick="rentCar('McLaren 720S')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- BMW M4 Convertible -->
+            <div class="car-card" data-category="convertible">
+                <div class="car-image">
+                    <div class="car-badge">CONVERTIBLE</div>
+                    <img src="img/Mazda mx 5.jpg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">Mazda MX-5 MIATA</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>473 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 4.1s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>I6 Turbo</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 3.800.000/hari</div>
+                    <p class="car-description">Mazda MX-5 Miata adalah mobil sport roadster legendaris buatan Mazda yang pertama kali<br>
+                    diperkenalkan pada tahun 1989. Mobil ini dikenal sebagai roadster 2-seater paling laris<br>
+                    di dunia berkat kombinasi desain klasik, handling yang lincah, bobot ringan, dan sensasi berkendara yang menyenangkan.</p>
+                    <button class="rent-btn" onclick="rentCar('BMW M4 Convertible')">Sewa Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Audi R8 V10 -->
+            <div class="car-card" data-category="racing">
+                <div class="car-image">
+                    <div class="car-badge">LUXURY</div>
+                    <img src="img/hyundai satria.jpeg" alt="">
+                </div>
+                <div class="car-info">
+                    <h3 class="car-name">HYUNDAI SATRIA</h3>
+                    <div class="car-specs">
+                        <div class="spec-item">
+                            <i class='bx bxs-dashboard'></i>
+                            <span>562 HP</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-tachometer'></i>
+                            <span>0-100: 3.5s</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class='bx bxs-gas-pump'></i>
+                            <span>V10</span>
+                        </div>
+                    </div>
+                    <div class="car-price">Rp 10.000.000/hari</div>
+                    <p class="car-description">Desain futuristik menyerupai pesawat luar angkasa dengan konsep “one curve design”.<br>
+Lampu depan LED berbentuk horizontal tipis, DRL memanjang, dan bodi membulat aerodinamis.<br>
+Pintu geser elektrik di kedua sisi, serta smart power tailgate.<br>
+Velg besar hingga 18 inci, memperkuat kesan premium.</p>
+                    <button class="rent-btn" onclick="rentCar('Audi R8 V10')">Sewa Sekarang</button>
+                </div>
+            </div>
+        </div>
+
+
+        
+        <!-- Special Offers -->
+        <div class="special-section">
+            <div style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-radius: 20px; padding: 30px; margin-top: 50px; text-align: center; box-shadow: var(--shadow);">
+                <h2 style="color: var(--main-color); margin-bottom: 15px;">🔥 Promo Spesial Sport Car</h2>
+                <p style="margin-bottom: 20px; color: #666;">Sewa mobil sport selama 3 hari atau lebih dan dapatkan diskon 20%!</p>
+                <button class="rent-btn" style="max-width: 200px; margin: 0 auto;" onclick="showPromo()">Lihat Promo</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
